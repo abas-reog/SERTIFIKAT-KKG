@@ -1,0 +1,8 @@
+{
+  "name": "Sertifikat KKG Sampung",
+  "description": "Aplikasi Pendaftaran Peserta \u0026 Cetak Sertifikat KKG Kelas 1 s/d 6, PAI \u0026 PJOK Kecamatan Sampung",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
